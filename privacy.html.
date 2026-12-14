@@ -3,28 +3,36 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Privacy Policy - Quataun Utility</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | Quataun Utility</title>
 </head>
 <body>
+
   <h1>Privacy Policy</h1>
   <p>Last updated: December 14, 2026</p>
 
   <h2>1. Information We Collect</h2>
-  <p>[Explain exactly what information your bot
-  collects, receives, and stores.]</p>
+  <p>Quataun Utility may receive Discord user IDs,
+  server IDs, usernames, and command information
+  when users interact with the bot. The actual
+  information collected depends on its features.</p>
 
   <h2>2. How We Use Information</h2>
-  <p>[Explain why your bot uses this information.]</p>
+  <p>Information is used to operate bot commands,
+  provide utility features, and maintain the service.</p>
 
   <h2>3. Data Storage</h2>
-  <p>[Explain where information is stored and
-  how long it is retained.]</p>
+  <p>Information storage and retention depend on
+  the bot's configuration.</p>
 
   <h2>4. Data Sharing</h2>
-  <p>[Explain whether information is shared
-  with third parties.]</p>
+  <p>We do not sell personal information.
+  Information may be processed by service providers
+  needed to operate the bot.</p>
 
   <h2>5. Contact</h2>
-  <p>[YOUR SUPPORT CONTACT]</p>
+  <p>For privacy questions, contact the bot's
+  support team through its official support server.</p>
+
 </body>
 </html>
